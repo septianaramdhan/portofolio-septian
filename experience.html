@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengalaman </title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <header>
+    <h1>Pengalaman & Sertifikat</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Tentang Saya</a>
+      <a href="skills.html">Keahlian</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+  <main>
+
+  <section id="experience">
+    <h2>Pengalaman</h2>
+
+    <div class="exp-card">
+      <img src="image.png" alt="Proyek Laravel">
+      <div class="exp-info">
+        <h3>Website Nagalen Guinz D'Mikeez </h3>
+        <p> Membuat website toko online sederhana untuk NGM Store, sebagai langkah awal membangun bisnis digital.</p>
+        <a href="https://ngmstore.infinityfreeapp.com" target="_blank" class="btn">Lihat Proyek</a>
+      </div>
+    </div>
+
+    <div class="exp-card">
+      <img src="image copy.png" alt="Dashboard Vue">
+      <div class="exp-info">
+        <h3>Website startup green-wiyata</h3>
+        <p>Membuat sebuah aplikasi startup greenwiyata sebagai project untuk sekolah adiwiyata. </p>
+        <a href="https://github.com/DianHakim/green-wiyata.git" target="_blank" class="btn">Lihat Proyek</a>
+      </div>
+    </div>
+
+        <div class="exp-card">
+      <img src="image copy 2.png" alt="Dashboard Vue">
+      <div class="exp-info">
+        <h3>Membuat UI Project UKK</h3>
+        <p>Membuat UI(User Interface) untuk sebuah project ukk kasir digital. </p>
+         <a href="https://www.figma.com/proto/cNeUmBaczt9z3nyHij5R9i/Untitled?node-id=0-1&t=GdgdpDLFYmMcAZqY-1/" target="_blank" class="btn">Lihat Proyek</a>
+     </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Sertifikat</h2>
+
+    <div class="cert-card">
+      <img src="e8288aa9-b624-4994-8404-a565d5f1f923.jpg" alt="Sertifikat Laravel">
+      <div class="cert-info">
+        <h3>Sertifikat Kunjungan Industri</h3>
+      </div>
+    </div>
+
+    <div class="cert-card">
+      <img src="1d4bcc1d-dfae-4a59-bb60-ecbc03fcdfc3.jpg" alt="Sertifikat JavaScript">
+      <div class="cert-info">
+        <h3>Sertifikat SmartTren</h3>
+          </div>
+    </div>
+    </main>
+    <footer>  <p>© 2025 Septiana Ramdhan</p></footer>
+<script>
+  const main = document.querySelector("main");
+
+  // animasi keluar sebelum pindah halaman
+  document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", e => {
+      const href = link.getAttribute("href");
+      if (!href || href.startsWith("#")) return;
+      e.preventDefault();
+      main.classList.add("page-leave");
+      setTimeout(() => {
+        window.location = href;
+      }, 600);
+    });
+  });
+
+  // animasi masuk
+  window.addEventListener("DOMContentLoaded", () => {
+    main.classList.add("page-up");
+  });
+</script>
+
+
+
+</body>
+</html>

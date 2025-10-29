@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Saya </title>
+  <link rel="stylesheet" href="page.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <header>
+    <h1>Kontak Saya</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Tentang Saya</a>
+      <a href="skills.html">Keahlian</a>
+      <a href="experience.html">Pengalaman</a>
+    </nav>
+  </header>
+
+  <main>
+  <section id="contact">
+    <h2>Hubungi Saya</h2>
+
+    <div class="contact-container">
+      <div class="contact-card">
+        <i class="fab fa-instagram"></i>
+        <h3>Instagram</h3>
+        <a href="https://instagram.com/septiannnnnnn._" target="_blank">@septiannnnnnn._</a>
+      </div>
+
+      <div class="contact-card">
+        <i class="fab fa-whatsapp"></i>
+        <h3>WhatsApp</h3>
+        <a href="https://wa.me/6285722250659" target="_blank">Chat via WhatsApp</a>
+      </div>
+
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <h3>Email</h3>
+        <a href="mailto:ramdhanseptian4@gmail.com">ramdhanseptian4@gmail.com</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Septiana Ramdhan</p>
+  </footer>
+  <script>
+  const main = document.querySelector("main");
+
+  // animasi keluar sebelum pindah halaman
+  document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", e => {
+      const href = link.getAttribute("href");
+      if (!href || href.startsWith("#")) return;
+      e.preventDefault();
+      main.classList.add("page-leave");
+      setTimeout(() => {
+        window.location = href;
+      }, 600);
+    });
+  });
+
+  // animasi masuk
+  window.addEventListener("DOMContentLoaded", () => {
+    main.classList.add("page-up");
+  });
+</script>
+
+</script>
+
+</body>
+</html>
