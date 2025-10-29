@@ -1,0 +1,279 @@
+/* === BASE STYLE === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #f9d65c;
+  line-height: 1.6;
+}
+
+/* === NAVBAR === */
+header {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f9d65c33;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+header h1 {
+  font-weight: 600;
+  color: #f9d65c;
+}
+
+nav a {
+  color: #f9d65c;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 8px #f9d65c;
+}
+
+/* === SECTION === */
+section {
+  padding: 120px 10%;
+  text-align: center;
+}
+
+h2 {
+  color: #f9d65c;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+.gold { color: #f9d65c; }
+
+/* === SKILLS === */
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill {
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  color: #f9d65c;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: #f9d65c;
+  color: #000;
+}
+
+/* === BUTTON === */
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #d4af37, #f9d65c);
+  color: #111;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+}
+
+/* === FOOTER === */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #f9d65c33;
+  color: #f9d65c99;
+}
+
+/* === SKILL BARS === */
+.skill-bar {
+  width: 80%;
+  max-width: 600px;
+  margin: 30px auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.label {
+  width: 100px;
+  text-align: left;
+  color: #f9d65c;
+  font-weight: 500;
+}
+
+.bar {
+  flex: 1;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  height: 12px;
+  position: relative;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.progress {
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #d4af37, #f9d65c);
+  border-radius: 10px;
+  transition: width 1.8s ease-out;
+}
+
+.percent {
+  width: 50px;
+  text-align: right;
+  color: #f9d65c;
+  font-weight: 500;
+}
+
+/* === PENGALAMAN & SERTIFIKAT === */
+#experience, #certificates {
+  padding: 60px 20px;
+  text-align: center;
+  color: #f9d65c;
+}
+
+.exp-card, .cert-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  margin: 20px auto;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exp-card:hover, .cert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+}
+
+.exp-card img, .cert-card img {
+  width: 40%;
+  height: auto;
+  object-fit: cover;
+  border-right: 2px solid #f9d65c;
+}
+
+.cert-card img {
+  transform: rotate(270deg);
+  transition: none; /* diam, ga muter pas hover */
+}
+
+.exp-info {
+  padding: 20px;
+  text-align: left;
+  flex: 1;
+}
+
+.cert-info {
+  padding: 20px 30px; /* kanan agak besar */
+  text-align: left;
+  flex: 1;
+  position: relative;
+  left: 30px; 
+}
+
+.exp-info h3{
+  color: #f9d65c;
+  margin-bottom: 10px;
+}
+
+.cert-info {
+  color:#f9d65c;
+  margin-bottom: 20px;
+}
+
+.exp-info p, .cert-info p {
+  color: #ddd;
+  font-size: 0.95rem;
+}
+
+/* === LINK BUTTON === */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: linear-gradient(90deg, #d4af37, #f9d65c);
+  color: #000;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #f9d65c, #d4af37);
+}
+
+/* === KONTAK === */
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-card a {
+  color: #f9d65c;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.contact-card a:hover {
+  color: #fff;
+  text-shadow: 0 0 8px #f9d65c;
+}
+
+/* icon kontak */
+.contact-card i {
+  font-size: 1.3rem;
+}
+
+/* === PAGE UP TRANSITION === */
+main {
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all 0.6s ease;
+  padding-top: 120px;
+}
+
+main.page-up {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+main.page-leave {
+  opacity: 0;
+  transform: translateY(-100px);
+}

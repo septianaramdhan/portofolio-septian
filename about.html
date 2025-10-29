@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Saya </title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <header>
+    <h1>Tentang Saya</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="skills.html">Keahlian</a>
+      <a href="experience.html">Pengalaman</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+
+  <section>
+    <h2>Siapa Saya?</h2>
+    <p><span class="gold">Halo! Saya Septiana Ramdhan</span> , seorang pelajar yang punya semangat besar untuk belajar dan berkembang. Saya punya mimpi untuk membangun brand dan bisnis yang bisa sukses sampai ke tingkat internasional. Walaupun saat ini masih merintis, saya yakin bahwa konsistensi dan keberanian mencoba adalah kunci untuk mencapai semua impian saya. Saya suka mengeksplorasi teknologi, membangun website, dan mencari cara untuk mengubah ide kreatif menjadi kenyataan.</p>
+  </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Septiana Ramdhan. Semua hak dilindungi.</p>
+  </footer>
+   <script>
+  const main = document.querySelector("main");
+
+  // animasi keluar sebelum pindah halaman
+  document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", e => {
+      const href = link.getAttribute("href");
+      if (!href || href.startsWith("#")) return;
+      e.preventDefault();
+      main.classList.add("page-leave");
+      setTimeout(() => {
+        window.location = href;
+      }, 600);
+    });
+  });
+
+  // animasi masuk
+  window.addEventListener("DOMContentLoaded", () => {
+    main.classList.add("page-up");
+  });
+</script>
+
+
+</body>
+</html>

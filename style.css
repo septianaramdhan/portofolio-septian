@@ -1,0 +1,153 @@
+/* === Global Style === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #111 20%, #000 100%);
+  color: #f9d65c;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* === Hero Section === */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Foto animasi masuk */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeZoomIn 1.5s ease forwards;
+}
+
+@keyframes fadeZoomIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Teks ngetik */
+#introText {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  border-right: 2px solid #f9d65c;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: caretBlink 1s steps(1) infinite;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+@keyframes caretBlink {
+  50% { border-color: transparent; }
+}
+
+/* Subtitle muncul lembut */
+.subtitle {
+  opacity: 0;
+  animation: fadeIn 2s ease 1.5s forwards;
+  color: #e5c84b;
+  font-size: 1.1em;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Tombol muncul dari bawah */
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #d4af37, #f9d65c);
+  color: #111;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease 3s forwards;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #f9d65c, #d4af37);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+  transform: scale(1.05);
+}
+
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === Bubble Background === */
+.bubbles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.bubbles span {
+  position: absolute;
+  bottom: -150px;
+  background: rgba(249, 214, 92, 0.15);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(249, 214, 92, 0.3);
+  animation: rise 10s linear infinite;
+  animation-duration: calc(120s / var(--i));
+}
+
+.bubbles span {
+  width: calc(10px + var(--i) * 2px);
+  height: calc(10px + var(--i) * 2px);
+  left: calc(10vw * var(--i) / 2);
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-100vh) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* === Responsif di HP === */
+@media (max-width: 600px) {
+  #introText {
+    font-size: 1.8em;
+  }
+  .profile-pic {
+    width: 120px;
+    height: 120px;
+  }
+  .btn {
+    padding: 8px 16px;
+  }
+}

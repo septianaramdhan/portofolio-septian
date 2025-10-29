@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keahlian </title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <header>
+    <h1>Keahlian Saya</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Tentang Saya</a>
+      <a href="experience.html">Pengalaman</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+  <section id="skills">
+    <h2>Keahlian Saya</h2>
+
+    <div class="skill-bar">
+      <span class="label">HTML</span>
+      <div class="bar"><div class="progress" style="--progress:85%"></div></div>
+      <span class="percent">85%</span>
+    </div>
+
+    <div class="skill-bar">
+      <span class="label">CSS</span>
+      <div class="bar"><div class="progress" style="--progress:80%"></div></div>
+      <span class="percent">80%</span>
+    </div>
+
+    <div class="skill-bar">
+      <span class="label">JavaScript</span>
+      <div class="bar"><div class="progress" style="--progress:80%"></div></div>
+      <span class="percent">80%</span>
+    </div>
+
+    <div class="skill-bar">
+      <span class="label">Vue.js</span>
+      <div class="bar"><div class="progress" style="--progress:30%"></div></div>
+      <span class="percent">30%</span>
+    </div>
+
+    <div class="skill-bar">
+      <span class="label">Laravel</span>
+      <div class="bar"><div class="progress" style="--progress:80%"></div></div>
+      <span class="percent">80%</span>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Septiana Ramdhan</p>
+  </footer>
+
+  <script>
+    // animasi progress bar saat muncul
+    const progressBars = document.querySelectorAll('.progress');
+    window.addEventListener('scroll', () => {
+      progressBars.forEach(bar => {
+        const rect = bar.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          bar.style.width = bar.style.getPropertyValue('--progress');
+        }
+      });
+    });
+  </script>
+  <script>
+  const main = document.querySelector("main");
+
+  // animasi keluar sebelum pindah halaman
+  document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", e => {
+      const href = link.getAttribute("href");
+      if (!href || href.startsWith("#")) return;
+      e.preventDefault();
+      main.classList.add("page-leave");
+      setTimeout(() => {
+        window.location = href;
+      }, 600);
+    });
+  });
+
+  // animasi masuk
+  window.addEventListener("DOMContentLoaded", () => {
+    main.classList.add("page-up");
+  });
+</script>
+
+
+</body>
+</html>
